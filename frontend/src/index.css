@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+html,
+body{
+  font-family: "Roboto", sans-serif;
+}
+
+@theme {
+  --color-primary: #349A51;
+  --color-t1: #222222;
+  --color-t2: #31363F;
+}
