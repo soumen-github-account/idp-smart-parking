@@ -126,7 +126,7 @@ const Dashboard = () => {
       </aside>
 
       {/* Main */}
-      <main className="flex-1 p-8 max-h-screen overflow-scroll scroll-hide">
+      <main className="flex-1 sm:p-8 px-4 py-8 max-h-screen overflow-scroll scroll-hide">
         {/* Top Section */}
         <div className="flex justify-between items-center mb-8">
           <div>
